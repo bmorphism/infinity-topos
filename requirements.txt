@@ -1,0 +1,5 @@
+opencv-python==4.12.0.88
+deepface==0.0.95
+numpy
+Pillow
+tensorflow

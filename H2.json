@@ -1,0 +1,37 @@
+{
+  "depth": 6,
+  "k_min": 4,
+  "lines": [
+    "Loops birth, loops that die,",
+    "bars cross quiet stone and hold;",
+    "shape keeps what persists."
+  ],
+  "stamps": [
+    [
+      1,
+      0,
+      2,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "time": 1755644393.8344362,
+  "signer_pub": null
+}

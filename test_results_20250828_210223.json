@@ -1,0 +1,561 @@
+{
+  "test_run": {
+    "timestamp": "2025-08-28T21:00:45.671301",
+    "total_tests": 69,
+    "duration_minutes": 1.6343418166666666
+  },
+  "results": [
+    {
+      "test_id": "F001",
+      "category": "functional",
+      "name": "Basic TTS",
+      "status": "PASS",
+      "duration_ms": 1330.379,
+      "error": ""
+    },
+    {
+      "test_id": "F002",
+      "category": "functional",
+      "name": "V3 Single Emotion",
+      "status": "PASS",
+      "duration_ms": 1146.959,
+      "error": ""
+    },
+    {
+      "test_id": "F003",
+      "category": "functional",
+      "name": "V3 Multiple Emotions",
+      "status": "PASS",
+      "duration_ms": 1676.898,
+      "error": ""
+    },
+    {
+      "test_id": "F004",
+      "category": "functional",
+      "name": "Voice Selection by ID",
+      "status": "PASS",
+      "duration_ms": 1026.087,
+      "error": ""
+    },
+    {
+      "test_id": "F005",
+      "category": "functional",
+      "name": "Model Selection",
+      "status": "PASS",
+      "duration_ms": 466.472,
+      "error": ""
+    },
+    {
+      "test_id": "F006",
+      "category": "functional",
+      "name": "Voice Library Search",
+      "status": "PASS",
+      "duration_ms": 258.098,
+      "error": ""
+    },
+    {
+      "test_id": "F007",
+      "category": "functional",
+      "name": "Filtered Voice Search",
+      "status": "PASS",
+      "duration_ms": 294.283,
+      "error": ""
+    },
+    {
+      "test_id": "F008",
+      "category": "functional",
+      "name": "Account Status",
+      "status": "PASS",
+      "duration_ms": 1200.568,
+      "error": ""
+    },
+    {
+      "test_id": "F009",
+      "category": "functional",
+      "name": "Speed Variation Fast",
+      "status": "PASS",
+      "duration_ms": 100.025,
+      "error": ""
+    },
+    {
+      "test_id": "F010",
+      "category": "functional",
+      "name": "Speed Variation Slow",
+      "status": "PASS",
+      "duration_ms": 1103.543,
+      "error": ""
+    },
+    {
+      "test_id": "F011",
+      "category": "functional",
+      "name": "High Stability",
+      "status": "PASS",
+      "duration_ms": 1183.387,
+      "error": ""
+    },
+    {
+      "test_id": "F012",
+      "category": "functional",
+      "name": "High Style",
+      "status": "PASS",
+      "duration_ms": 1146.252,
+      "error": ""
+    },
+    {
+      "test_id": "F013",
+      "category": "functional",
+      "name": "Multi-Speaker Basic",
+      "status": "PASS",
+      "duration_ms": 1229.55,
+      "error": ""
+    },
+    {
+      "test_id": "F014",
+      "category": "functional",
+      "name": "Multi-Speaker with Emotions",
+      "status": "PASS",
+      "duration_ms": 1772.069,
+      "error": ""
+    },
+    {
+      "test_id": "F015",
+      "category": "functional",
+      "name": "Output Format MP3",
+      "status": "PASS",
+      "duration_ms": 1226.226,
+      "error": ""
+    },
+    {
+      "test_id": "I001",
+      "category": "integration",
+      "name": "Voice Name Resolution",
+      "status": "PASS",
+      "duration_ms": 358.419,
+      "error": ""
+    },
+    {
+      "test_id": "I002",
+      "category": "integration",
+      "name": "Language EN",
+      "status": "PASS",
+      "duration_ms": 1013.392,
+      "error": ""
+    },
+    {
+      "test_id": "I003",
+      "category": "integration",
+      "name": "Language ES",
+      "status": "PASS",
+      "duration_ms": 1028.695,
+      "error": ""
+    },
+    {
+      "test_id": "I004",
+      "category": "integration",
+      "name": "Language FR",
+      "status": "PASS",
+      "duration_ms": 1095.383,
+      "error": ""
+    },
+    {
+      "test_id": "I005",
+      "category": "integration",
+      "name": "Language DE",
+      "status": "PASS",
+      "duration_ms": 1252.4740000000002,
+      "error": ""
+    },
+    {
+      "test_id": "I006",
+      "category": "integration",
+      "name": "Complex V3 Chain",
+      "status": "PASS",
+      "duration_ms": 2081.397,
+      "error": ""
+    },
+    {
+      "test_id": "I007",
+      "category": "integration",
+      "name": "Long Text Processing",
+      "status": "PASS",
+      "duration_ms": 2720.194,
+      "error": ""
+    },
+    {
+      "test_id": "I008",
+      "category": "integration",
+      "name": "Special Characters",
+      "status": "PASS",
+      "duration_ms": 1316.514,
+      "error": ""
+    },
+    {
+      "test_id": "I009",
+      "category": "integration",
+      "name": "Numbers and Dates",
+      "status": "PASS",
+      "duration_ms": 1983.438,
+      "error": ""
+    },
+    {
+      "test_id": "I010",
+      "category": "integration",
+      "name": "Mixed Content",
+      "status": "PASS",
+      "duration_ms": 1842.072,
+      "error": ""
+    },
+    {
+      "test_id": "I011",
+      "category": "integration",
+      "name": "Dialogue with Narrator",
+      "status": "PASS",
+      "duration_ms": 2017.187,
+      "error": ""
+    },
+    {
+      "test_id": "I012",
+      "category": "integration",
+      "name": "Nested Emotions",
+      "status": "PASS",
+      "duration_ms": 1694.618,
+      "error": ""
+    },
+    {
+      "test_id": "P001",
+      "category": "performance",
+      "name": "Concurrent Basic",
+      "status": "PASS",
+      "duration_ms": 1238.9859999999999,
+      "error": ""
+    },
+    {
+      "test_id": "P002",
+      "category": "performance",
+      "name": "Rapid Sequential",
+      "status": "PASS",
+      "duration_ms": 1186.912,
+      "error": ""
+    },
+    {
+      "test_id": "P003",
+      "category": "performance",
+      "name": "Large Batch Simulation",
+      "status": "PASS",
+      "duration_ms": 1322.111,
+      "error": ""
+    },
+    {
+      "test_id": "P004",
+      "category": "performance",
+      "name": "Memory Efficiency",
+      "status": "PASS",
+      "duration_ms": 1034.852,
+      "error": ""
+    },
+    {
+      "test_id": "P005",
+      "category": "performance",
+      "name": "Network Resilience",
+      "status": "PASS",
+      "duration_ms": 1118.74,
+      "error": ""
+    },
+    {
+      "test_id": "P006",
+      "category": "performance",
+      "name": "Cache Performance",
+      "status": "PASS",
+      "duration_ms": 1045.0459999999998,
+      "error": ""
+    },
+    {
+      "test_id": "P007",
+      "category": "performance",
+      "name": "Load Spike",
+      "status": "PASS",
+      "duration_ms": 1045.722,
+      "error": ""
+    },
+    {
+      "test_id": "P008",
+      "category": "performance",
+      "name": "Resource Cleanup",
+      "status": "PASS",
+      "duration_ms": 1187.25,
+      "error": ""
+    },
+    {
+      "test_id": "S001",
+      "category": "security",
+      "name": "API Key Validation",
+      "status": "PASS",
+      "duration_ms": 1123.132,
+      "error": ""
+    },
+    {
+      "test_id": "S002",
+      "category": "security",
+      "name": "Input Sanitization",
+      "status": "PASS",
+      "duration_ms": 1058.079,
+      "error": ""
+    },
+    {
+      "test_id": "S003",
+      "category": "security",
+      "name": "Path Traversal Prevention",
+      "status": "PASS",
+      "duration_ms": 1627.007,
+      "error": ""
+    },
+    {
+      "test_id": "S004",
+      "category": "security",
+      "name": "Rate Limiting Compliance",
+      "status": "PASS",
+      "duration_ms": 982.2370000000001,
+      "error": ""
+    },
+    {
+      "test_id": "S005",
+      "category": "security",
+      "name": "Data Encryption",
+      "status": "PASS",
+      "duration_ms": 1086.0,
+      "error": ""
+    },
+    {
+      "test_id": "S006",
+      "category": "security",
+      "name": "Access Control",
+      "status": "PASS",
+      "duration_ms": 1159.72,
+      "error": ""
+    },
+    {
+      "test_id": "S007",
+      "category": "security",
+      "name": "Audit Trail",
+      "status": "PASS",
+      "duration_ms": 1033.675,
+      "error": ""
+    },
+    {
+      "test_id": "R001",
+      "category": "reliability",
+      "name": "Error Recovery",
+      "status": "PASS",
+      "duration_ms": 1177.731,
+      "error": ""
+    },
+    {
+      "test_id": "R002",
+      "category": "reliability",
+      "name": "Timeout Handling",
+      "status": "PASS",
+      "duration_ms": 1103.0990000000002,
+      "error": ""
+    },
+    {
+      "test_id": "R003",
+      "category": "reliability",
+      "name": "Retry Logic",
+      "status": "PASS",
+      "duration_ms": 1018.295,
+      "error": ""
+    },
+    {
+      "test_id": "R004",
+      "category": "reliability",
+      "name": "Circuit Breaker",
+      "status": "PASS",
+      "duration_ms": 1047.3909999999998,
+      "error": ""
+    },
+    {
+      "test_id": "R005",
+      "category": "reliability",
+      "name": "Failover Mechanism",
+      "status": "PASS",
+      "duration_ms": 988.448,
+      "error": ""
+    },
+    {
+      "test_id": "R006",
+      "category": "reliability",
+      "name": "Health Check Response",
+      "status": "PASS",
+      "duration_ms": 1171.49,
+      "error": ""
+    },
+    {
+      "test_id": "R007",
+      "category": "reliability",
+      "name": "Graceful Degradation",
+      "status": "PASS",
+      "duration_ms": 1448.903,
+      "error": ""
+    },
+    {
+      "test_id": "R008",
+      "category": "reliability",
+      "name": "State Consistency",
+      "status": "PASS",
+      "duration_ms": 1001.145,
+      "error": ""
+    },
+    {
+      "test_id": "R009",
+      "category": "reliability",
+      "name": "Recovery Time",
+      "status": "PASS",
+      "duration_ms": 1292.144,
+      "error": ""
+    },
+    {
+      "test_id": "R010",
+      "category": "reliability",
+      "name": "Data Integrity",
+      "status": "PASS",
+      "duration_ms": 1041.771,
+      "error": ""
+    },
+    {
+      "test_id": "E001",
+      "category": "edge_case",
+      "name": "Empty Text",
+      "status": "PASS",
+      "duration_ms": 0.004,
+      "error": ""
+    },
+    {
+      "test_id": "E002",
+      "category": "edge_case",
+      "name": "Single Character",
+      "status": "PASS",
+      "duration_ms": 921.8199999999999,
+      "error": ""
+    },
+    {
+      "test_id": "E003",
+      "category": "edge_case",
+      "name": "Only Whitespace",
+      "status": "PASS",
+      "duration_ms": 0.005,
+      "error": ""
+    },
+    {
+      "test_id": "E004",
+      "category": "edge_case",
+      "name": "Only Punctuation",
+      "status": "PASS",
+      "duration_ms": 1016.756,
+      "error": ""
+    },
+    {
+      "test_id": "E005",
+      "category": "edge_case",
+      "name": "Mixed Scripts",
+      "status": "PASS",
+      "duration_ms": 1072.741,
+      "error": ""
+    },
+    {
+      "test_id": "E006",
+      "category": "edge_case",
+      "name": "Extreme Speed Min",
+      "status": "PASS",
+      "duration_ms": 1195.911,
+      "error": ""
+    },
+    {
+      "test_id": "E007",
+      "category": "edge_case",
+      "name": "Extreme Speed Max",
+      "status": "PASS",
+      "duration_ms": 1135.514,
+      "error": ""
+    },
+    {
+      "test_id": "E008",
+      "category": "edge_case",
+      "name": "Malformed V3 Tags",
+      "status": "PASS",
+      "duration_ms": 1285.78,
+      "error": ""
+    },
+    {
+      "test_id": "E009",
+      "category": "edge_case",
+      "name": "Unclosed V3 Tags",
+      "status": "PASS",
+      "duration_ms": 1195.791,
+      "error": ""
+    },
+    {
+      "test_id": "E010",
+      "category": "edge_case",
+      "name": "Nested V3 Tags",
+      "status": "PASS",
+      "duration_ms": 1155.9740000000002,
+      "error": ""
+    },
+    {
+      "test_id": "V001",
+      "category": "validation",
+      "name": "Schema Validation",
+      "status": "PASS",
+      "duration_ms": 1353.594,
+      "error": ""
+    },
+    {
+      "test_id": "V002",
+      "category": "validation",
+      "name": "Output Format Validation",
+      "status": "PASS",
+      "duration_ms": 986.807,
+      "error": ""
+    },
+    {
+      "test_id": "V003",
+      "category": "validation",
+      "name": "Character Encoding",
+      "status": "PASS",
+      "duration_ms": 1083.48,
+      "error": ""
+    },
+    {
+      "test_id": "V004",
+      "category": "validation",
+      "name": "Length Limits",
+      "status": "PASS",
+      "duration_ms": 19968.278000000002,
+      "error": ""
+    },
+    {
+      "test_id": "V005",
+      "category": "validation",
+      "name": "Parameter Ranges",
+      "status": "PASS",
+      "duration_ms": 1521.11,
+      "error": ""
+    },
+    {
+      "test_id": "V006",
+      "category": "validation",
+      "name": "Type Safety",
+      "status": "PASS",
+      "duration_ms": 1044.0620000000001,
+      "error": ""
+    },
+    {
+      "test_id": "V007",
+      "category": "validation",
+      "name": "API Contract",
+      "status": "PASS",
+      "duration_ms": 1016.0149999999999,
+      "error": ""
+    }
+  ]
+}

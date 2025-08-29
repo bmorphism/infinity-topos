@@ -1,0 +1,128 @@
+                    ╔════════════════════════════════════════════════════════════════════╗
+                    ║               JULIA CURRICULA FOR COMPUTATIONAL INTUITION           ║
+                    ║                    Algorithms & Data Structures                     ║
+                    ╚════════════════════════════════════════════════════════════════════╝
+                                                    │
+                           ┌────────────────────────┼────────────────────────┐
+                           │                        │                        │
+                    ┌─────────────┐         ┌─────────────┐         ┌─────────────┐
+                    │   ACADEMIC  │         │ INTERACTIVE │         │ PERFORMANCE │
+                    │  CURRICULA  │         │  LEARNING   │         │ & ADVANCED  │
+                    │  (Secs 1-9) │         │ (Secs 10-15)│         │ (Secs 16-24)│
+                    └─────────────┘         └─────────────┘         └─────────────┘
+                           │                        │                        │
+              ┌────────────┼────────────┐          │               ┌────────┼────────┐
+              │            │            │          │               │        │        │
+        ┌──────────┐ ┌──────────┐ ┌──────────┐    │         ┌──────────┐ ┌──────────┐
+        │MIT Comp  │ │UC Berkeley│ │JuliaAcad │    │         │Modern    │ │Data      │
+        │Thinking  │ │Math Apps │ │& Community│    │         │Julia     │ │Structures│
+        │18.S191   │ │          │ │Resources │    │         │Workflows │ │.jl       │
+        └──────────┘ └──────────┘ └──────────┘    │         └──────────┘ └──────────┘
+              │            │            │          │               │        │
+              │            │            │          │               │        │
+        Interactive  Mathematical   Progressive   │         Performance  Production
+        Pluto       Applications    Daily         │         Optimization Quality
+        Notebooks   Focus          Practice       │         Techniques   Implementations
+                                                  │
+                                                  │
+                                    ┌─────────────┼─────────────┐
+                                    │             │             │
+                              ┌──────────┐ ┌──────────┐ ┌──────────┐
+                              │Pluto.jl  │ │Mathigon  │ │VisuAlgo  │
+                              │Reactive  │ │Structured│ │Reference │
+                              │Notebooks │ │Course    │ │          │
+                              └──────────┘ └──────────┘ └──────────┘
+                                    │             │             │
+                              Real-time    Interactive   Algorithm
+                              Parameter    Exercises     Visualization
+                              Exploration  & Feedback    Concepts
+                                                  │
+                                                  │
+                    ╔════════════════════════════════════════════════════════════════════╗
+                    ║                    SCIENTIFIC MACHINE LEARNING                     ║
+                    ║                      & DOMAIN APPLICATIONS                        ║
+                    ║                        (Sections 25-35)                          ║
+                    ╚════════════════════════════════════════════════════════════════════╝
+                                                  │
+                           ┌──────────────────────┼──────────────────────┐
+                           │                      │                      │
+                    ┌─────────────┐       ┌─────────────┐       ┌─────────────┐
+                    │   SCIML     │       │   DOMAIN    │       │  ADVANCED   │
+                    │ FOUNDATIONS │       │ SPECIFIC    │       │INTEGRATION  │
+                    │ (25-27)     │       │ APPS (28-30)│       │ (31-35)     │
+                    └─────────────┘       └─────────────┘       └─────────────┘
+                           │                      │                      │
+              ┌────────────┼────────────┐        │               ┌──────┼──────┐
+              │            │            │        │               │      │      │
+        ┌──────────┐ ┌──────────┐ ┌──────────┐  │         ┌──────────┐ ┌──────────┐
+        │MIT 18.337│ │DiffEq.jl │ │SciML     │  │         │Research  │ │Community │
+        │SciML     │ │Numerical │ │Workshop  │  │         │Pipeline  │ │& Industry│
+        │Course    │ │Methods   │ │Materials │  │         │          │ │Connection│
+        └──────────┘ └──────────┘ └──────────┘  │         └──────────┘ └──────────┘
+              │            │            │        │               │      │
+        Graduate     World-Class    Hands-on     │         Open     Professional
+        Level HPC    Implementations Exercises   │         Science  Development
+        + ML + NA                                 │         
+                                                  │
+                                    ┌─────────────┼─────────────┐
+                                    │             │             │
+                              ┌──────────┐ ┌──────────┐ ┌──────────┐
+                              │Comp Bio  │ │HPC Data  │ │Machine   │
+                              │BISC195   │ │Analytics │ │Learning  │
+                              │Wellesley │ │ENCCS     │ │GeeksforG │
+                              └──────────┘ └──────────┘ └──────────┘
+                                    │             │             │
+                              Biological   Big Data      ML Theory
+                              Applications Performance   + Julia
+                                                  │
+                    ╔════════════════════════════════════════════════════════════════════╗
+                    ║                         LEARNING PATHWAYS                         ║
+                    ╚════════════════════════════════════════════════════════════════════╝
+                                                  │
+                           ┌──────────────────────┼──────────────────────┐
+                           │                      │                      │
+                    ┌─────────────┐       ┌─────────────┐       ┌─────────────┐
+                    │  BEGINNER   │       │INTERMEDIATE │       │  ADVANCED   │
+                    │   PATH      │       │    PATH     │       │    PATH     │
+                    └─────────────┘       └─────────────┘       └─────────────┘
+                           │                      │                      │
+                           │                      │                      │
+                    Think Julia ──┐        UC Berkeley ──┐        MIT SciML ──┐
+                           │       │              │       │              │     │
+                    MIT Comp Think─┤       MIT Advanced──┤       Contribute───┤
+                           │       │              │       │              │     │
+                    30 Days Julia──┤       Pluto Collex──┤       Research─────┘
+                           │       │              │       │              │
+                    Mathigon Course┘       JuliaAcad ────┘       Industry───┘
+
+                    ╔════════════════════════════════════════════════════════════════════╗
+                    ║                           KEY FEATURES                            ║
+                    ╠════════════════════════════════════════════════════════════════════╣
+                    ║  🚀 PERFORMANCE FIRST: Julia's speed enables algorithmic thinking ║
+                    ║  🔬 MATHEMATICAL: Strong connection between CS concepts & math     ║
+                    ║  ⚡ INTERACTIVE: Real-time exploration with Pluto notebooks       ║
+                    ║  📊 VISUAL: Algorithm behavior through parameter manipulation     ║
+                    ║  🎯 INTUITIVE: Multiple dispatch teaches algorithmic design       ║
+                    ║  🌐 REPRODUCIBLE: Built-in package management ensures consistency ║
+                    ║  🏭 PRODUCTION: Same language from research to industrial apps    ║
+                    ║  🤝 COMMUNITY: Active educational ecosystem and collaboration     ║
+                    ╚════════════════════════════════════════════════════════════════════╝
+
+                    ╔════════════════════════════════════════════════════════════════════╗
+                    ║                        ECOSYSTEM INTEGRATION                      ║
+                    ╚════════════════════════════════════════════════════════════════════╝
+                                                  │
+                    ┌─────────────────────────────┼─────────────────────────────┐
+                    │                             │                             │
+              ┌──────────────┐            ┌──────────────┐            ┌──────────────┐
+              │  VISUALIZATION│            │ PERFORMANCE  │            │ SCIENTIFIC   │
+              │               │            │              │            │ COMPUTING    │
+              │ • Makie.jl    │            │ • BenchmarkT │            │ • DiffEq.jl  │
+              │ • Plots.jl    │            │ • Profiling  │            │ • ModelingTK │
+              │ • PlotlyJS    │            │ • @btime     │            │ • Flux.jl    │
+              │ • GraphPlot   │            │ • Memory     │            │ • MLJ.jl     │
+              └──────────────┘            └──────────────┘            └──────────────┘
+                    │                             │                             │
+              Interactive              Algorithm                   Real-World
+              Algorithm               Performance                 Applications
+              Exploration             Analysis

@@ -1,0 +1,43 @@
+{
+  "payload": {
+    "lines": [
+      "Loops birth, loops that die,",
+      "bars cross quiet stone and hold;",
+      "shape keeps what persists."
+    ],
+    "stamps": [
+      [
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        2,
+        2
+      ]
+    ],
+    "depth": 6,
+    "k_min": 4,
+    "note": "",
+    "nonce": "12345",
+    "time": 1755644266.572941,
+    "signer_pub": "hmac-sha256:q9ip_U1W_6IfIzcWeLHZBW670l36wZkEbc-s3LqScpA"
+  },
+  "sig": "35UfpWmMOAI7wnd0ojNq4DX9M2O05z3oOIlahecvijE",
+  "sig_kind": "hmac-sha256"
+}

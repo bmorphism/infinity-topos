@@ -1,0 +1,20 @@
+{
+  "name": "infinity-topos",
+  "version": "1.0.0",
+  "description": "## Overview A distributed witnessing system using RISC Zero's zkVM with rolling update support and transitive self-reflexivity verification capabilities.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^0.2.64",
+    "@signalapp/better-sqlite3": "^9.0.13",
+    "@supabase/supabase-js": "^2.49.4",
+    "duckdb": "^1.2.1",
+    "livekit-client": "^2.8.1",
+    "livekit-server-sdk": "^2.9.7"
+  }
+}

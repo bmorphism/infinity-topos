@@ -1,0 +1,90 @@
+{
+  "model_name": "BAAI/bge-base-en-v1.5",
+  "created_at": "2025-08-19T20:55:11.592576",
+  "total_files": 9,
+  "files": [
+    "./.topos/cline/README.md",
+    "./.topos/cline/implementation.md",
+    "./.topos/cline/testing.md",
+    "./.topos/cline/tools.md",
+    "./.topos/discopy/discopy/CONTRIBUTING.md",
+    "./.topos/discopy/discopy/README.md",
+    "./.topos/discopy/discopy/docs/extra/blogs.md",
+    "./.topos/discopy/discopy/docs/extra/papers.md",
+    "./.topos/flix-sdk/examples.md"
+  ],
+  "metadata": {
+    "./.topos/cline/README.md": {
+      "file_path": "./.topos/cline/README.md",
+      "size_bytes": 3305,
+      "modified_time": 1737111566.30193,
+      "content_hash": "fb122a28dd7c4916f224e88fb41f312c",
+      "content_length": 3305,
+      "embedding_dim": 768
+    },
+    "./.topos/cline/implementation.md": {
+      "file_path": "./.topos/cline/implementation.md",
+      "size_bytes": 10813,
+      "modified_time": 1737111502.278435,
+      "content_hash": "044c6a0f86212f0c6cb106647f9f9554",
+      "content_length": 10813,
+      "embedding_dim": 768
+    },
+    "./.topos/cline/testing.md": {
+      "file_path": "./.topos/cline/testing.md",
+      "size_bytes": 8559,
+      "modified_time": 1737111543.6424224,
+      "content_hash": "f24e94b8b1cf0ba9efd69da13e8fc4c0",
+      "content_length": 8559,
+      "embedding_dim": 768
+    },
+    "./.topos/cline/tools.md": {
+      "file_path": "./.topos/cline/tools.md",
+      "size_bytes": 6188,
+      "modified_time": 1737111459.2057374,
+      "content_hash": "fef5d68590d6073c96803656cf35a2a5",
+      "content_length": 6188,
+      "embedding_dim": 768
+    },
+    "./.topos/discopy/discopy/CONTRIBUTING.md": {
+      "file_path": "./.topos/discopy/discopy/CONTRIBUTING.md",
+      "size_bytes": 1217,
+      "modified_time": 1737127017.3088603,
+      "content_hash": "a1ce2433c40e29ce734a1b56ddf4bb49",
+      "content_length": 1217,
+      "embedding_dim": 768
+    },
+    "./.topos/discopy/discopy/README.md": {
+      "file_path": "./.topos/discopy/discopy/README.md",
+      "size_bytes": 16970,
+      "modified_time": 1737127017.3090327,
+      "content_hash": "e27e726cc198bf6f1ef3a5c8da679eb9",
+      "content_length": 16936,
+      "embedding_dim": 768
+    },
+    "./.topos/discopy/discopy/docs/extra/blogs.md": {
+      "file_path": "./.topos/discopy/discopy/docs/extra/blogs.md",
+      "size_bytes": 1063,
+      "modified_time": 1737127017.3968232,
+      "content_hash": "f498906223f7375c88d6218954cee78c",
+      "content_length": 1063,
+      "embedding_dim": 768
+    },
+    "./.topos/discopy/discopy/docs/extra/papers.md": {
+      "file_path": "./.topos/discopy/discopy/docs/extra/papers.md",
+      "size_bytes": 6933,
+      "modified_time": 1737127017.3969204,
+      "content_hash": "efdf077fcc889ae11dce37ef081be336",
+      "content_length": 6931,
+      "embedding_dim": 768
+    },
+    "./.topos/flix-sdk/examples.md": {
+      "file_path": "./.topos/flix-sdk/examples.md",
+      "size_bytes": 5768,
+      "modified_time": 1737110063.6763465,
+      "content_hash": "c6ec1572864b43569249b8d82c7160b0",
+      "content_length": 5768,
+      "embedding_dim": 768
+    }
+  }
+}
